@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/ideal-city-baltimore-light.png">
+<a href="art/full/primavera-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/ideal-city-baltimore-dark.png">
-  <img alt="The Ideal City by Fra Carnevale, c. 1480, as ASCII art" src="art/ideal-city-baltimore-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/primavera-dark.png">
+  <img alt="Primavera by Sandro Botticelli, c. 1480, as ASCII art" src="art/primavera-light.png">
 </picture>
 </a>
-<sub><i>The Ideal City, Fra Carnevale, c. 1480 · <a href="art/full">full size</a></i></sub>
+<sub><i>Primavera, Sandro Botticelli, c. 1480 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
