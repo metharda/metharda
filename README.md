@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/primavera-light.png">
+<a href="art/full/tribute-money-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/primavera-dark.png">
-  <img alt="Primavera by Sandro Botticelli, c. 1480, as ASCII art" src="art/primavera-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/tribute-money-dark.png">
+  <img alt="The Tribute Money by Masaccio, c. 1425, as ASCII art" src="art/tribute-money-light.png">
 </picture>
 </a>
-<sub><i>Primavera, Sandro Botticelli, c. 1480 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Tribute Money, Masaccio, c. 1425 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
