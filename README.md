@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/tribute-money-light.png">
+<a href="art/full/census-at-bethlehem-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tribute-money-dark.png">
-  <img alt="The Tribute Money by Masaccio, c. 1425, as ASCII art" src="art/tribute-money-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/census-at-bethlehem-dark.png">
+  <img alt="The Census at Bethlehem by Pieter Bruegel the Elder, 1566, as ASCII art" src="art/census-at-bethlehem-light.png">
 </picture>
 </a>
-<sub><i>The Tribute Money, Masaccio, c. 1425 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Census at Bethlehem, Pieter Bruegel the Elder, 1566 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
