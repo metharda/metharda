@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/ideal-city-baltimore-light.png">
+<a href="art/full/flagellation-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/ideal-city-baltimore-dark.png">
-  <img alt="The Ideal City by Fra Carnevale, c. 1480, as ASCII art" src="art/ideal-city-baltimore-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/flagellation-dark.png">
+  <img alt="The Flagellation of Christ by Piero della Francesca, c. 1460, as ASCII art" src="art/flagellation-light.png">
 </picture>
 </a>
-<sub><i>The Ideal City, Fra Carnevale, c. 1480 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Flagellation of Christ, Piero della Francesca, c. 1460 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
