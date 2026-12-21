@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/census-at-bethlehem-light.png">
+<a href="art/full/tower-of-babel-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/census-at-bethlehem-dark.png">
-  <img alt="The Census at Bethlehem by Pieter Bruegel the Elder, 1566, as ASCII art" src="art/census-at-bethlehem-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/tower-of-babel-dark.png">
+  <img alt="The Tower of Babel by Pieter Bruegel the Elder, 1563, as ASCII art" src="art/tower-of-babel-light.png">
 </picture>
 </a>
-<sub><i>The Census at Bethlehem, Pieter Bruegel the Elder, 1566 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Tower of Babel, Pieter Bruegel the Elder, 1563 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
