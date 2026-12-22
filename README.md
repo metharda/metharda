@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/tower-of-babel-light.png">
+<a href="art/full/creation-of-adam-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/tower-of-babel-dark.png">
-  <img alt="The Tower of Babel by Pieter Bruegel the Elder, 1563, as ASCII art" src="art/tower-of-babel-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/creation-of-adam-dark.png">
+  <img alt="The Creation of Adam by Michelangelo, c. 1512, as ASCII art" src="art/creation-of-adam-light.png">
 </picture>
 </a>
-<sub><i>The Tower of Babel, Pieter Bruegel the Elder, 1563 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Creation of Adam, Michelangelo, c. 1512 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
