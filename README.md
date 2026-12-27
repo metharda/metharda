@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/architectural-veduta-light.png">
+<a href="art/full/school-of-athens-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/architectural-veduta-dark.png">
-  <img alt="Architectural Veduta by attr. Francesco di Giorgio Martini, c. 1490, as ASCII art" src="art/architectural-veduta-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/school-of-athens-dark.png">
+  <img alt="The School of Athens by Raphael, 1511, as ASCII art" src="art/school-of-athens-light.png">
 </picture>
 </a>
-<sub><i>Architectural Veduta, attr. Francesco di Giorgio Martini, c. 1490 · <a href="art/full">full size</a></i></sub>
+<sub><i>The School of Athens, Raphael, 1511 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
