@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/school-of-athens-light.png">
+<a href="art/full/last-supper-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/school-of-athens-dark.png">
-  <img alt="The School of Athens by Raphael, 1511, as ASCII art" src="art/school-of-athens-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/last-supper-dark.png">
+  <img alt="The Last Supper by Leonardo da Vinci, c. 1498, as ASCII art" src="art/last-supper-light.png">
 </picture>
 </a>
-<sub><i>The School of Athens, Raphael, 1511 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Last Supper, Leonardo da Vinci, c. 1498 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
