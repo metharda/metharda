@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/last-supper-light.png">
+<a href="art/full/birth-of-venus-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/last-supper-dark.png">
-  <img alt="The Last Supper by Leonardo da Vinci, c. 1498, as ASCII art" src="art/last-supper-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/birth-of-venus-dark.png">
+  <img alt="The Birth of Venus by Sandro Botticelli, c. 1485, as ASCII art" src="art/birth-of-venus-light.png">
 </picture>
 </a>
-<sub><i>The Last Supper, Leonardo da Vinci, c. 1498 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Birth of Venus, Sandro Botticelli, c. 1485 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
