@@ -1,11 +1,11 @@
 <!-- art:start -->
-<a href="art/full/birth-of-venus-light.png">
+<a href="art/full/ideal-city-baltimore-light.png">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/birth-of-venus-dark.png">
-  <img alt="The Birth of Venus by Sandro Botticelli, c. 1485, as ASCII art" src="art/birth-of-venus-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="art/ideal-city-baltimore-dark.png">
+  <img alt="The Ideal City by Fra Carnevale, c. 1480, as ASCII art" src="art/ideal-city-baltimore-light.png">
 </picture>
 </a>
-<sub><i>The Birth of Venus, Sandro Botticelli, c. 1485 · <a href="art/full">full size</a></i></sub>
+<sub><i>The Ideal City, Fra Carnevale, c. 1480 · <a href="art/full">full size</a></i></sub>
 <!-- art:end -->
 
 ### hi, i'm arda
